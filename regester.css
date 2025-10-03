@@ -1,0 +1,39 @@
+    body {
+        font-family: Arial;
+        background-color: #f4f4f4;
+        background-image: url(../images/bj2.jpg);
+    }
+    .form-box {
+        width: 450px;
+        margin: 50px auto; 
+        padding: 20px;
+        background: white; 
+        opacity: 0.6;
+        border-radius: 8px;
+        box-shadow: 0 0 10px #ccc;
+        
+    }
+    input, select {
+        width: 95%;
+        padding: 10px;
+        margin: 10px 0;
+    }
+    button {
+        width: 100%; 
+        padding: 10px;
+        background: #28a745;
+        color: white;
+        border: none;
+        border-radius: 5px;
+    }
+    span{
+        padding: 10px;
+        margin-top: 20px;
+    }
+    a{
+        text-decoration: none;
+    }
+    a:hover{
+        color: blue;
+        transition: 0.5s;
+    }
