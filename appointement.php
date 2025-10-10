@@ -73,7 +73,9 @@ $app_res = mysqli_query($conn, $app_sql);
 
                 <div class="button-group">
                     <button type="submit" class="btn-primary">Add Appointment</button>
+                    <a href="doctor_dashboard.php" class="btn-secondary">Back</a>
                 </div>
+
             </form>
         </div>
     </div>

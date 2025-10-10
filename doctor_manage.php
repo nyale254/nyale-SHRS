@@ -23,10 +23,21 @@ $result = mysqli_query($conn, $query);
 
     <div class="sidebar">
         <h2>Doctor Panel</h2>
-        <a href="doctor_dashboard.php">Dashboard</a>
-        <a href="doctor_view_student_list.php">View patients list</a>
-        <a href="doctor_manage.php">Manage patient record</a>
-        <a href="log_out.php">Logout</a>
+        <a href="doctor_dashboard.php">🏠Home</a>
+        <a href="doctor_view_students.php">
+            <img src="images/record.icon.svg" alt="record Icon" width="28" height="28">
+            View patients list
+        </a>
+
+        <a href="doctor_manage.php">
+            <img src="images/manage-dashboard.icon.svg" alt=" logutIcon" width="24" height="24">
+            Manage patient record
+        </a>
+
+        <a href="log_out.php">
+            <img src="images/logout.icon.svg" alt=" logutIcon" width="24" height="24">
+            Logout
+        </a>
     </div>
 
     <div class="main-content">

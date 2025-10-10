@@ -32,6 +32,9 @@ if (isset($_POST["Login"])) {
                 } elseif ($row['usertype'] == "doctor") {
                     header("Location: doctor_dashboard.php");
                     exit();
+                } elseif ($row['usertype'] == "admin") {
+                     header("Location:admin/admin_dashboard.php");
+                     exit();
                 } else {
                     $error = "Unknown user type.";
                 }
@@ -64,8 +67,7 @@ if (isset($_POST["Login"])) {
       <input type="text" name="username" placeholder="Username" required>
       <input type="password" name="password" placeholder="Password" required>
       <input type="submit" value="Login" name="Login">
-      <p>Do not have an account? <a href="regester.php">Sign_up</a>
-      </p>
+      
     </form>
   </div>
 </body>

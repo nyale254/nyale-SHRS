@@ -1,0 +1,52 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f6fa;
+    margin: 0;
+    padding: 20px;
+    background-image: url(../images/bj2.jpg);
+}
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+table {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+th, td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+th {
+    background: #2c3e50;
+    color: white;
+    text-transform: uppercase;
+}
+tr:hover {
+    background: #f1f1f1;
+}
+.no-data {
+    text-align: center;
+    padding: 20px;
+    color: #555;
+}
+.back-btn {
+    display: block;
+    width: 150px;
+    margin: 20px auto;
+    text-align: center;
+    background: #27ae60;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+.back-btn:hover {
+    background: #219150;
+}

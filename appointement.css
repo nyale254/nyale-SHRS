@@ -3,6 +3,7 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
+    background-image: url(../images/bj2.jpg);
 }
 
 .container {
@@ -44,27 +45,46 @@ body {
 
 .form-group input,
 .form-group textarea {
-    width: 100%;
+    width: 95%;
     padding: 10px;
     border: 1px solid #ddd;
     border-radius: 5px;
 }
 
 .button-group {
-    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+    text-align: center;
 }
 
 .btn-primary {
     background-color: #4ca1af;
     border: none;
     color: #fff;
-    padding: 10px 15px;
-    border-radius: 5px;
-    cursor: pointer;
 }
 
 .btn-primary:hover {
     background-color: #2c3e50;
+}
+
+.btn-secondary {
+    background-color: #ccc;
+    color: #333;
+}
+
+.btn-secondary:hover {
+    background-color: #aaa;
 }
 
 table {
